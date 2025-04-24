@@ -1,3 +1,5 @@
+블로그 - https://choicco.tistory.com/7
+
 ## Kubernetes Objects
 ### Resource와 Object
 쿠버네티스는 클러스터를 구성하기 위한 정보를 Object로 정의합니다. ([공식 문서](https://kubernetes.io/ko/docs/concepts/overview/working-with-objects/kubernetes-objects/))
